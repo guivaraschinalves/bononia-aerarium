@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bononia Aerarium — Concursos, Renda e Calendário na Itália (2027–2029)</title>
+  <title>Bononia Aerarium — Concursos, Renda e Calendário na Itália (2027–2030)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261225b" />
 </head>
 <body>
   <div class="marble-overlay" aria-hidden="true"></div>
@@ -57,8 +57,8 @@
       <div class="kpi-grid">
         <article class="kpi-plaque">
           <div class="kpi-roman">I · CERTAMINA</div>
-          <div class="kpi-value">US$ 100k+</div>
-          <div class="kpi-label">Pools globais em Quant &amp; Trading (WorldQuant, IMC)</div>
+          <div class="kpi-value">US$ 25 mil</div>
+          <div class="kpi-label">1º lugar por equipe no IMC Prosperity, o maior prêmio com participação confirmada durante o mestrado</div>
         </article>
         <article class="kpi-plaque">
           <div class="kpi-roman">II · TUTORATO</div>
@@ -67,7 +67,7 @@
         </article>
         <article class="kpi-plaque">
           <div class="kpi-roman">III · THESIS</div>
-          <div class="kpi-value">€ 1.500 – € 3.500</div>
+          <div class="kpi-value">€ 1.000 – € 3.500</div>
           <div class="kpi-label">Premi di Laurea para teses em Finanças e Economia</div>
         </article>
         <article class="kpi-plaque">
@@ -84,14 +84,15 @@
     <div class="container">
       <div class="section-header">
         <span class="section-numeral">TABULA I · FASTI</span>
-        <h2>Calendário Projetado (Out/2027 – Out/2029)</h2>
-        <p>Projeção baseada nas janelas históricas anuais de cada edital e competição. As janelas anuais do Ano 1 repetem-se no Ano 2.</p>
+        <h2>Calendário Projetado (Out/2027 – Set/2030)</h2>
+        <p>Projeção a partir das datas da última edição de cada edital. Os concursos que não aceitam o caso saíram daqui, e a cor ao lado do nome mostra a situação de cada um. Prêmios de tese vêm depois da defesa.</p>
       </div>
 
       <div class="controls-bar">
         <div class="pill-group" role="group" aria-label="Selecionar ciclo do calendário">
           <button class="pill active" data-cycle="ano1">Ano 1 (Out/27 – Set/28)</button>
-          <button class="pill" data-cycle="ano2">Ano 2 &amp; Tese (Out/28 – Out/29)</button>
+          <button class="pill" data-cycle="ano2">Ano 2 &amp; Tese (Out/28 – Set/29)</button>
+          <button class="pill" data-cycle="pos">Depois da tese (Out/29 – Set/30)</button>
         </div>
         <div class="pill-group" role="group" aria-label="Filtrar categoria do calendário">
           <button class="pill-sub active" data-cal-filter="all">Tudo</button>
@@ -105,8 +106,11 @@
         <div id="gantt-container" class="gantt-scroll"></div>
         <div class="gantt-legend">
           <span><i class="dot dot-unibo"></i> Editais Unibo</span>
-          <span><i class="dot dot-concurso"></i> Concursos Internacionais</span>
-          <span><i class="dot dot-tese"></i> Premi di Laurea (2029)</span>
+          <span><i class="dot dot-concurso"></i> Concursos</span>
+          <span><i class="dot dot-tese"></i> Prêmios de tese</span>
+          <span><i class="verdict-dot v-pode"></i> Pode</span>
+          <span><i class="verdict-dot v-cond"></i> Pode, com condição</span>
+          <span><i class="verdict-dot v-verificar"></i> A confirmar</span>
         </div>
       </div>
 
@@ -122,7 +126,7 @@
       <div class="section-header">
         <span class="section-numeral">TABULA II · CERTAMINA &amp; ARS</span>
         <h2>Oportunidades por Competência</h2>
-        <p>Todas as competições, prêmios acadêmicos e chamadas organizadas pelas habilidades exigidas, separando o que gera caixa direto do que rende currículo ou hardware.</p>
+        <p>Cada cartão diz quem pode participar e traz o link da fonte. Requisitos conferidos em <strong>25/12/2026</strong> para um mestrando da Unibo sem cidadania italiana ou da UE.</p>
       </div>
 
       <div class="matrix-card">
@@ -140,38 +144,38 @@
               <tr>
                 <td><strong>1. Quant &amp; Trading</strong></td>
                 <td>Python, estatística, séries temporais</td>
-                <td>WorldQuant IQC, IMC Prosperity, Citadel, Optiver, RETC, Kaggle, Numerai, Reply</td>
-                <td><span class="status-pill status-yes">Sim (exceto Reply)</span></td>
+                <td>IMC Prosperity, Prediction League, Quantpedia, RETC</td>
+                <td><span class="status-pill status-yes">Sim</span></td>
               </tr>
               <tr>
                 <td><strong>2. Valuation &amp; Portfólio</strong></td>
                 <td>Modelagem financeira, <em>equity research</em></td>
-                <td>GCCH (Harvard), SDA Bocconi, Stock Pitch Europa, Accuracy, CFA, Bloomberg</td>
-                <td><span class="status-pill status-mix">GCCH / Bocconi (€ 5k+)</span></td>
+                <td>Kellogg–Morgan Stanley, GCCH, Natixis, CFA</td>
+                <td><span class="status-pill status-mix">Kellogg / GCCH</span></td>
               </tr>
               <tr>
                 <td><strong>3. Consultoria &amp; Cases</strong></td>
                 <td>Estratégia corporativa, <em>pitch</em>, finanças</td>
-                <td>WU Business Case, BCG Strategy Cup, BNP Ace Manager, Bain, P&amp;G CEO</td>
-                <td><span class="status-pill status-mix">WU / BCG / BNP</span></td>
+                <td>WU Business Case, Deloitte Monitor</td>
+                <td><span class="status-pill status-mix">Só WU</span></td>
               </tr>
               <tr>
                 <td><strong>4. Economia Política &amp; Macro</strong></td>
                 <td>Escrita analítica, política monetária, mercado</td>
-                <td>St. Gallen, Hayek (MPS), Fraser (Graduate), Law &amp; Economics, IEA</td>
+                <td>Vernon Smith, St. Gallen, AI.conometrics, Hayek</td>
                 <td><span class="status-pill status-yes">Sim</span></td>
               </tr>
               <tr>
                 <td><strong>5. Acadêmico &amp; Pós-Mestrado</strong></td>
                 <td>Dissertação empírica, pesquisa, monitoria</td>
-                <td>ASSIOM FOREX, Mario Arcelli, DSE Unibo, Banca d'Italia, UniCredit, ABI/ANIA/fRDB</td>
+                <td>Premio Antitrust, Giannoccolo (LMAEM), Salvatici, ASSIOM FOREX, Banca d'Italia</td>
                 <td><span class="status-pill status-yes">Sim</span></td>
               </tr>
               <tr>
                 <td><strong>6. Inovação &amp; Startups</strong></td>
                 <td>Prototipação, modelo de negócio</td>
-                <td>Startup Day Unibo (Almacube), Hackathons (ex.: Invitalia)</td>
-                <td><span class="status-pill status-yes">Sim / Incubação</span></td>
+                <td>Invitalia, Startup Day Unibo, Start Cup</td>
+                <td><span class="status-pill status-yes">Pouco, para o projeto</span></td>
               </tr>
               <tr>
                 <td><strong>7. Trabalho &amp; Didática</strong></td>
@@ -193,11 +197,25 @@
           <button class="pill" data-comp-filter="economia">Economia Política</button>
           <button class="pill" data-comp-filter="academico">Acadêmico &amp; Pós</button>
           <button class="pill" data-comp-filter="inovacao">Inovação &amp; Startups</button>
-          <button class="pill" data-comp-filter="prestigio">Sem Dinheiro (Alerta)</button>
+          <button class="pill" data-comp-filter="prestigio">Sem dinheiro confirmado</button>
         </div>
+        <div class="pill-group" role="group" aria-label="Filtrar competições por elegibilidade">
+          <button class="pill-sub active" data-elig-filter="all">Qualquer situação</button>
+          <button class="pill-sub" data-elig-filter="pode">Pode participar</button>
+          <button class="pill-sub" data-elig-filter="cond">Com condição</button>
+          <button class="pill-sub" data-elig-filter="verificar">A confirmar</button>
+        </div>
+        <span id="competitions-count" class="count-note" aria-live="polite"></span>
       </div>
 
       <div id="competitions-grid" class="cards-grid"></div>
+
+      <div class="excluded-card" id="excluidos">
+        <span class="section-numeral">DAMNATIO MEMORIAE</span>
+        <h3>Fora da lista: não aceitam o seu caso</h3>
+        <ul id="excluded-list" class="roman-list"></ul>
+        <p id="unconfirmed-note" class="card-foot"></p>
+      </div>
     </div>
   </section>
 
@@ -221,11 +239,12 @@
             <li><strong>200 horas:</strong> € 2.490,00</li>
             <li><strong>400 horas:</strong> € 4.980,00</li>
           </ul>
+          <p><strong>Quem pode:</strong> matriculados na Unibo. No edital lido (2025/26, serviços didáticos), a entrevista cobra bom italiano <em>e</em> inglês, e o limite é ter menos de 30 anos. Cada edital tem regras próprias.</p>
           <p class="card-foot">Isentos de IRPEF; há apenas desconto de 1/3 da alíquota INPS (Gestione Separata).</p>
         </article>
 
         <article class="roman-card">
-          <div class="card-tag">ATENÇÃO AO CORTE ISEE</div>
+          <div class="card-tag">ATENÇÃO AO ITALIANO E AO ISEE</div>
           <h3>Colaboração "150 Ore" (Unibo)</h3>
           <p>Trabalho parcial em bibliotecas, laboratórios e atendimento ao estudante dentro da universidade.</p>
           <ul class="roman-list">
@@ -233,7 +252,8 @@
             <li><strong>Teto anual:</strong> até € 1.275,00 (isentos de imposto)</li>
             <li><strong>Prazo típico:</strong> edital de outono, fecha no fim de novembro</li>
           </ul>
-          <p class="card-foot">A seleção pontua créditos (CFU), idade e ISEE (renda/patrimônio familiar), o que pode reduzir sua pontuação se não tiver ISEE baixo.</p>
+          <p><strong>Quem pode:</strong> matriculados que cumpram os requisitos de renda e mérito. Estrangeiros precisam comprovar <strong>italiano A2</strong> antes de começar, e a Unibo oferece curso gratuito.</p>
+          <p class="card-foot">A fila considera, nesta ordem: ser idôneo à bolsa ER.GO sem recebê-la, créditos obtidos no último ano, menor ISEE (renda e patrimônio da família) e menor idade. No primeiro ano, sem créditos, a chance tende a ser menor. <a href="https://www.unibo.it/it/studiare/borse-di-studio-e-agevolazioni/bando-per-attivita-di-collaborazione-150-ore" target="_blank" rel="noopener">Fonte oficial</a></p>
         </article>
 
         <article class="roman-card">
@@ -360,11 +380,12 @@
         <a href="https://www.studenti.unibo.it" target="_blank" rel="noopener">Studenti Online</a>
       </div>
       <div class="footer-note">
-        Nota: competições de data variável (Hayek Essay Contest, IEA, BNP Paribas Ace Manager e prêmios departamentais DSE) devem ser verificadas na abertura anual de cada edital.
+        Requisitos conferidos em 25/12/2026. Datas futuras são projeções e nenhuma edição de 2028 em diante está garantida. Leia o regulamento do ano antes de se inscrever.
       </div>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="data.js?v=20261225b"></script>
+  <script src="app.js?v=20261225b"></script>
 </body>
 </html>
