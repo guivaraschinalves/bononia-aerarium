@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261225b" />
+  <link rel="stylesheet" href="styles.css?v=20261225c" />
 </head>
 <body>
   <div class="marble-overlay" aria-hidden="true"></div>
@@ -34,9 +34,10 @@
         <span>BONONIA AERARIUM</span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#universidade">Universidades</a>
         <a href="#calendario">Calendário</a>
         <a href="#concursos">Concursos</a>
-        <a href="#unibo">Unibo &amp; Trabalho</a>
+        <a href="#trabalho">Trabalho</a>
         <a href="#lex">Lex Romana</a>
         <a href="#simulador">Simulador</a>
       </nav>
@@ -46,10 +47,10 @@
   <!-- Hero Section -->
   <section id="topo" class="hero">
     <div class="container hero-inner">
-      <div class="roman-inscription">BONONIA · AD MMXXVII – MMXXIX · ECONOMIA &amp; FINANÇAS</div>
-      <h1>O Manual do Erário em Bolonha</h1>
+      <div class="roman-inscription">BONONIA · VENETIA · PATAVIUM · AD MMXXVII – MMXXIX · ECONOMIA &amp; FINANÇAS</div>
+      <h1>O Manual do Erário em Bolonha, Veneza ou Pádova</h1>
       <p class="hero-subtitle">
-        Estratégias de financiamento próprio durante o mestrado na Itália, sem depender de bolsas como <strong>MAECI</strong> ou <strong>IYT</strong>: competições que pagam em dinheiro, editais da Unibo, estágios na Emília-Romanha e limites legais.
+        Estratégias de financiamento próprio durante o mestrado na Itália, sem depender de bolsas como <strong>MAECI</strong> ou <strong>IYT</strong>: competições que pagam em dinheiro, editais da universidade, estágios e limites legais. Escolha a cidade abaixo e o site se ajusta.
       </p>
 
       <div class="meander-border" aria-hidden="true"></div>
@@ -61,9 +62,9 @@
           <div class="kpi-label">1º lugar por equipe no IMC Prosperity, o maior prêmio com participação confirmada durante o mestrado</div>
         </article>
         <article class="kpi-plaque">
-          <div class="kpi-roman">II · TUTORATO</div>
-          <div class="kpi-value">€ 1.245 – € 4.980</div>
-          <div class="kpi-label">Assegni Unibo isentos de IRPEF (100h a 400h)</div>
+          <div class="kpi-roman">II · TUTORATUS</div>
+          <div class="kpi-value">€ 11 – € 16 / hora</div>
+          <div class="kpi-label">Faixa da tutoria nas três universidades, somando valores brutos e líquidos</div>
         </article>
         <article class="kpi-plaque">
           <div class="kpi-roman">III · THESIS</div>
@@ -75,6 +76,84 @@
           <div class="kpi-value">20h / sem</div>
           <div class="kpi-label">Teto legal no visto de estudo (1.040h/ano)</div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- University selector -->
+  <section id="universidade" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TRES URBES · TRIA GYMNASIA</span>
+        <h2>Escolha a Universidade</h2>
+        <p>A escolha filtra o calendário, os cartões, os trabalhos e o simulador. Os concursos sem etiqueta de cidade valem nas três.</p>
+      </div>
+
+      <div class="pill-group uni-picker" role="group" aria-label="Escolher universidade">
+        <button class="pill active" data-uni-filter="all" aria-pressed="true">As três</button>
+        <button class="pill" data-uni-filter="unibo" aria-pressed="false">Bolonha (Unibo)</button>
+        <button class="pill" data-uni-filter="unive" aria-pressed="false">Veneza (Ca' Foscari)</button>
+        <button class="pill" data-uni-filter="unipd" aria-pressed="false">Pádova (Unipd)</button>
+      </div>
+
+      <div class="matrix-card">
+        <div class="gantt-scroll">
+          <table class="matrix-table uni-table">
+            <thead>
+              <tr>
+                <th>O que muda</th>
+                <th data-uni-col="unibo">Bolonha</th>
+                <th data-uni-col="unive">Veneza (Ca' Foscari)</th>
+                <th data-uni-col="unipd">Pádova</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Colaboração no campus</strong></td>
+                <td data-uni-col="unibo">€ 1.275 por 150h</td>
+                <td data-uni-col="unive">€ 1.135 por 150h, com bônus</td>
+                <td data-uni-col="unipd">€ 1.652 por 200h</td>
+              </tr>
+              <tr>
+                <td><strong>Italiano exigido nela</strong></td>
+                <td data-uni-col="unibo">A2, com comprovante</td>
+                <td data-uni-col="unive">B2, com certificado</td>
+                <td data-uni-col="unipd">Edital não cita nível</td>
+              </tr>
+              <tr>
+                <td><strong>Último prazo</strong></td>
+                <td data-uni-col="unibo">26 de novembro</td>
+                <td data-uni-col="unive">30 de setembro</td>
+                <td data-uni-col="unipd">30 de novembro</td>
+              </tr>
+              <tr>
+                <td><strong>Tutoria</strong></td>
+                <td data-uni-col="unibo">€ 12,45/h brutos, de 100h a 400h</td>
+                <td data-uni-col="unive">€ 16,22/h brutos, em blocos de 30h, até 90h por ano</td>
+                <td data-uni-col="unipd">€ 11,45/h líquidos, até 250h</td>
+              </tr>
+              <tr>
+                <td><strong>Idioma na tutoria</strong></td>
+                <td data-uni-col="unibo">Bom italiano e inglês</td>
+                <td data-uni-col="unive">Inglês B2 nas disciplinas em inglês</td>
+                <td data-uni-col="unipd">Italiano adequado, visto na entrevista</td>
+              </tr>
+              <tr>
+                <td><strong>Trabalho que dispensa italiano</strong></td>
+                <td data-uni-col="unibo">Não encontrei</td>
+                <td data-uni-col="unive">Ca' Foscari on the Map, até € 1.867</td>
+                <td data-uni-col="unipd">Não encontrei</td>
+              </tr>
+              <tr>
+                <td><strong>Prêmio ou bolsa da casa</strong></td>
+                <td data-uni-col="unibo">Giannoccolo, € 1.500</td>
+                <td data-uni-col="unive">Gasbarri, € 6.300 (a confirmar)</td>
+                <td data-uni-col="unipd">Nenhum compatível encontrado</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="card-foot">Valores e prazos das últimas edições lidas. Bruto e líquido estão indicados porque cada edital informa de um jeito, então não compare direto.</p>
       </div>
     </div>
   </section>
@@ -96,7 +175,7 @@
         </div>
         <div class="pill-group" role="group" aria-label="Filtrar categoria do calendário">
           <button class="pill-sub active" data-cal-filter="all">Tudo</button>
-          <button class="pill-sub" data-cal-filter="unibo">Unibo</button>
+          <button class="pill-sub" data-cal-filter="campus">Universidade</button>
           <button class="pill-sub" data-cal-filter="concurso">Concursos</button>
           <button class="pill-sub" data-cal-filter="tese">Prêmios de Tese</button>
         </div>
@@ -105,7 +184,7 @@
       <div class="gantt-card">
         <div id="gantt-container" class="gantt-scroll"></div>
         <div class="gantt-legend">
-          <span><i class="dot dot-unibo"></i> Editais Unibo</span>
+          <span><i class="dot dot-campus"></i> Editais da universidade</span>
           <span><i class="dot dot-concurso"></i> Concursos</span>
           <span><i class="dot dot-tese"></i> Prêmios de tese</span>
           <span><i class="verdict-dot v-pode"></i> Pode</span>
@@ -115,7 +194,12 @@
       </div>
 
       <div class="callout-stone">
-        <strong>Atenção pré-embarque (Jul–Set/2027):</strong> a primeira leva anual dos <em>assegni di tutorato</em> da Unibo costuma fechar entre julho e setembro. Assim que tiver matrícula formalizada, acompanhe <a href="https://bandi.unibo.it" target="_blank" rel="noopener">bandi.unibo.it</a> e o <a href="https://www.studenti.unibo.it" target="_blank" rel="noopener">Studenti Online</a>.
+        <strong>Antes do embarque (Jul–Set/2027):</strong> parte dos editais fecha antes ou logo na chegada. Separe cedo os documentos do ISEE, o índice de renda familiar.
+        <ul class="roman-list">
+          <li data-uni="unibo"><strong>Bolonha:</strong> a primeira leva de tutoria costuma fechar entre julho e setembro. Acompanhe <a href="https://bandi.unibo.it" target="_blank" rel="noopener">bandi.unibo.it</a>.</li>
+          <li data-uni="unive"><strong>Veneza:</strong> a 150 ore fechou em 30/set, já com ISEE pronto, e as tutorias de Economia do 1º semestre, em 26/ago e 4/set. Acompanhe <a href="https://www.unive.it/web/it/8289" target="_blank" rel="noopener">os editais de Economia</a>.</li>
+          <li data-uni="unipd"><strong>Pádova:</strong> a 200 ore abriu em 13/jul e foi até 30/nov, então há folga depois da matrícula. Acompanhe <a href="https://www.unipd.it/collaborazioni-studenti-200-ore" target="_blank" rel="noopener">a página da 200 ore</a>.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -126,7 +210,7 @@
       <div class="section-header">
         <span class="section-numeral">TABULA II · CERTAMINA &amp; ARS</span>
         <h2>Oportunidades por Competência</h2>
-        <p>Cada cartão diz quem pode participar e traz o link da fonte. Requisitos conferidos em <strong>25/12/2026</strong> para um mestrando da Unibo sem cidadania italiana ou da UE.</p>
+        <p>Cada cartão diz quem pode participar e traz o link da fonte. Requisitos conferidos em <strong>25/12/2026</strong> para mestrandos em Bolonha, Veneza ou Pádova sem cidadania italiana ou da UE.</p>
       </div>
 
       <div class="matrix-card">
@@ -168,19 +252,19 @@
               <tr>
                 <td><strong>5. Acadêmico &amp; Pós-Mestrado</strong></td>
                 <td>Dissertação empírica, pesquisa, monitoria</td>
-                <td>Premio Antitrust, Giannoccolo (LMAEM), Salvatici, ASSIOM FOREX, Banca d'Italia</td>
+                <td>Premio Antitrust, Salvatici, ASSIOM FOREX, Giannoccolo (Bolonha), Gasbarri (Veneza)</td>
                 <td><span class="status-pill status-yes">Sim</span></td>
               </tr>
               <tr>
                 <td><strong>6. Inovação &amp; Startups</strong></td>
                 <td>Prototipação, modelo de negócio</td>
-                <td>Invitalia, Startup Day Unibo, Start Cup</td>
+                <td>Invitalia, Start Cup Padova, Start Cup Emilia-Romagna, Startup Day Unibo</td>
                 <td><span class="status-pill status-yes">Pouco, para o projeto</span></td>
               </tr>
               <tr>
                 <td><strong>7. Trabalho &amp; Didática</strong></td>
                 <td>Rotina corporativa, tutoria, ensino</td>
-                <td>Assegni di tutorato, 150 ore, Tirocini, Part-time, Ripetizioni (<a href="#unibo">ver Tabula III</a>)</td>
+                <td>Tutoria, 150 ou 200 ore, Tirocini, Part-time, Ripetizioni (<a href="#trabalho">ver Tabula III</a>)</td>
                 <td><span class="status-pill status-yes">Renda mensal</span></td>
               </tr>
             </tbody>
@@ -212,25 +296,25 @@
 
       <div class="excluded-card" id="excluidos">
         <span class="section-numeral">DAMNATIO MEMORIAE</span>
-        <h3>Fora da lista: não aceitam o seu caso</h3>
+        <h3>Fora da lista: não aceitam este perfil</h3>
         <ul id="excluded-list" class="roman-list"></ul>
         <p id="unconfirmed-note" class="card-foot"></p>
       </div>
     </div>
   </section>
 
-  <!-- Unibo & Work Options -->
-  <section id="unibo" class="section section-parchment">
+  <!-- Work Options -->
+  <section id="trabalho" class="section section-parchment">
     <div class="container">
       <div class="section-header">
         <span class="section-numeral">TABULA III · STIPENDIA</span>
-        <h2>Trabalho na Unibo e no Mercado Italiano</h2>
-        <p>Fontes de renda previsível durante o mestrado para cobrir moradia e custos em Bolonha.</p>
+        <h2>Trabalho na Universidade e no Mercado Italiano</h2>
+        <p>Fontes de renda previsível durante o mestrado para ajudar com moradia e custos. O nível de italiano muda bastante o que dá para fazer.</p>
       </div>
 
       <div class="work-grid">
-        <article class="roman-card">
-          <div class="card-tag">PRIORIDADE · ISENTO DE IRPEF</div>
+        <article class="roman-card" data-uni="unibo">
+          <div class="card-tag">BOLONHA · ISENTO DE IRPEF</div>
           <h3>Assegni di Tutorato (Unibo)</h3>
           <p>Bolsas de tutoria didática ou de apoio para mestrandos auxiliarem alunos da graduação e serviços do campus via Studenti Online.</p>
           <ul class="roman-list">
@@ -243,8 +327,8 @@
           <p class="card-foot">Isentos de IRPEF; há apenas desconto de 1/3 da alíquota INPS (Gestione Separata).</p>
         </article>
 
-        <article class="roman-card">
-          <div class="card-tag">ATENÇÃO AO ITALIANO E AO ISEE</div>
+        <article class="roman-card" data-uni="unibo">
+          <div class="card-tag">BOLONHA · ITALIANO A2 BASTA</div>
           <h3>Colaboração "150 Ore" (Unibo)</h3>
           <p>Trabalho parcial em bibliotecas, laboratórios e atendimento ao estudante dentro da universidade.</p>
           <ul class="roman-list">
@@ -256,13 +340,79 @@
           <p class="card-foot">A fila considera, nesta ordem: ser idôneo à bolsa ER.GO sem recebê-la, créditos obtidos no último ano, menor ISEE (renda e patrimônio da família) e menor idade. No primeiro ano, sem créditos, a chance tende a ser menor. <a href="https://www.unibo.it/it/studiare/borse-di-studio-e-agevolazioni/bando-per-attivita-di-collaborazione-150-ore" target="_blank" rel="noopener">Fonte oficial</a></p>
         </article>
 
+        <article class="roman-card" data-uni="unive">
+          <div class="card-tag">VENEZA · EM INGLÊS</div>
+          <h3>Ca' Foscari on the Map</h3>
+          <p>Redes sociais, vídeo e eventos para o escritório internacional da universidade.</p>
+          <ul class="roman-list">
+            <li><strong>180 horas:</strong> € 1.676 (€ 7,00/h + bônus de € 416)</li>
+            <li><strong>200 horas:</strong> € 1.867 (€ 7,00/h + bônus de € 467)</li>
+            <li><strong>Prazo típico:</strong> 26 de novembro, para trabalhar de janeiro a janeiro</li>
+          </ul>
+          <p><strong>Quem pode:</strong> mestrandos desde o 1º ano. Coordenação de redes sociais pede inglês C1, e as outras vagas, B2. Italiano só soma pontos.</p>
+          <p class="card-foot">Foram 10 vagas em 2026. Não acumula com a 150 ore no mesmo ano, e quem faz intercâmbio não pode. <a href="https://www.unive.it/pag/fileadmin/user_upload/ateneo/lavora_con_noi/collaborazioni/2026/ENGLISH-SYNOPSIS-CALL-FOR-APPLICATIONS_ENG_WEB_2026-2027.pdf" target="_blank" rel="noopener">Fonte oficial</a></p>
+        </article>
+
+        <article class="roman-card" data-uni="unive">
+          <div class="card-tag">VENEZA · PAGA MAIS POR HORA</div>
+          <h3>Tutorato do Departamento de Economia</h3>
+          <p>Aulas de exercícios para disciplinas como Microeconomics, Financial Economics e Financial Mathematics.</p>
+          <ul class="roman-list">
+            <li><strong>Valor por hora:</strong> € 16,22 brutos</li>
+            <li><strong>Cada tutoria:</strong> 30 horas, € 486,60</li>
+            <li><strong>Teto anual:</strong> 90 horas, € 1.459,80</li>
+          </ul>
+          <p><strong>Quem pode:</strong> no 1º ano basta a matrícula, mas doutorandos têm preferência e algumas vagas pedem prova já feita no curso. No 2º ano, pelo menos 24 créditos. Disciplina em inglês pede inglês B2, verificado na entrevista. Para aula em italiano, um dos editais cobra B2.</p>
+          <p class="card-foot">Pode acumular com a colaboração no campus. <a href="https://www.unive.it/web/fileadmin/user_upload/dipartimenti/DEC/doc/bandi/tutorato/2026/2026_1302_tutorato_IIsem2627_bando.pdf" target="_blank" rel="noopener">Edital do 2º semestre</a> · <a href="https://www.unive.it/web/it/8289" target="_blank" rel="noopener">Todos os editais</a></p>
+        </article>
+
+        <article class="roman-card" data-uni="unive">
+          <div class="card-tag">VENEZA · EXIGE ITALIANO B2</div>
+          <h3>150 Ore e Tutorato Informativo</h3>
+          <p>Bibliotecas, atendimento e orientação de estudantes. Fica para quando o italiano subir de nível.</p>
+          <ul class="roman-list">
+            <li><strong>150 ore:</strong> € 6,50/h + € 160 ao concluir, até € 1.135. Prazo em 30/set</li>
+            <li><strong>Tutorato informativo:</strong> € 1.867 por 200 horas. Prazo em 20/mai</li>
+            <li><strong>Escritório internacional:</strong> pede italiano e inglês C1</li>
+          </ul>
+          <p><strong>Quem pode:</strong> na 150 ore, estrangeiros provam B2 com certificado, e a fila considera o menor ISEE.</p>
+          <p class="card-foot">Só uma colaboração por ano. <a href="https://www.unive.it/pag/fileadmin/user_upload/ateneo/diritto-allo-studio/collaborazioni/2026_27/Bando_Collaborazioni_Generiche_2026-2027.pdf" target="_blank" rel="noopener">Edital da 150 ore</a> · <a href="https://www.unive.it/collaborazioni-mirate" target="_blank" rel="noopener">Outras colaborações</a></p>
+        </article>
+
+        <article class="roman-card" data-uni="unipd">
+          <div class="card-tag">PÁDOVA · DESDE O 1º ANO</div>
+          <h3>Colaboração "200 Ore"</h3>
+          <p>Trabalho parcial em bibliotecas, salas de estudo e escritórios da universidade.</p>
+          <ul class="roman-list">
+            <li><strong>Serviços em geral:</strong> € 8,26/h líquidos, até € 1.652</li>
+            <li><strong>Salas de estudo:</strong> € 7,02/h líquidos, até € 1.404</li>
+            <li><strong>Prazo:</strong> de 13/jul a 30/nov na última edição</li>
+          </ul>
+          <p><strong>Quem pode:</strong> mestrandos em tempo integral com ISEE de até € 70 mil. No 1º ano não há créditos mínimos, e quem vem de outra universidade entra com nota média na fila. O edital não cita nível de italiano, mas o setor pode avaliar isso.</p>
+          <p class="card-foot">Isento de IRPEF e acumula com a bolsa regional e com a tutoria. <a href="https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20Collaborazioni%20Studenti_ok%202026-27.pdf" target="_blank" rel="noopener">Fonte oficial</a></p>
+        </article>
+
+        <article class="roman-card" data-uni="unipd">
+          <div class="card-tag">PÁDOVA · PARA O 2º ANO</div>
+          <h3>Assegni di Tutorato (Unipd)</h3>
+          <p>Tutoria nos cursos, apoio a alunos com deficiência e recepção de estrangeiros.</p>
+          <ul class="roman-list">
+            <li><strong>Valor por hora:</strong> € 11,45 líquidos (€ 12,97 brutos)</li>
+            <li><strong>Tutor de curso:</strong> até 250 horas, € 2.862,50 líquidos</li>
+            <li><strong>Buddy de estrangeiros:</strong> 35 horas, cerca de € 400 líquidos</li>
+          </ul>
+          <p><strong>Quem pode:</strong> quem já estava matriculado em Pádova no ano anterior, então o alvo é maio de 2028. Em economia, o edital aceita Applied Economics, Accounting, Finance and Business Consulting e Management for Sustainable Firms. O italiano é avaliado na entrevista, e o buddy pede bom conhecimento do idioma.</p>
+          <p class="card-foot">Última inscrição: de 5 a 25/mai. <a href="https://wwwassets.unipd.it/sites/default/files/2026-05/1.%20Bando_Tutor_Corsi_2026_0.pdf" target="_blank" rel="noopener">Tutor de curso</a> · <a href="https://wwwassets.unipd.it/sites/default/files/2026-05/2.%20Bando_TutorProgetti%20di%20supporto_2026_0.pdf" target="_blank" rel="noopener">Projetos e buddy</a></p>
+        </article>
+
         <article class="roman-card">
-          <div class="card-tag">EMÍLIA-ROMANHA</div>
+          <div class="card-tag">EMÍLIA-ROMANHA E VÊNETO</div>
           <h3>Tirocini (Estágios Remunerados)</h3>
-          <p>Porta de entrada para consultorias, bancos e empresas de dados em Bolonha e Milão.</p>
+          <p>Porta de entrada para consultorias, bancos e empresas da região. Muitas vagas pedem italiano acima de A2.</p>
           <ul class="roman-list">
             <li><strong>Tirocinio Curriculare:</strong> vale créditos do mestrado e não exige conversão de visto; bolsa é opcional pela empresa.</li>
-            <li><strong>Tirocinio Extracurriculare:</strong> lei da Emília-Romanha exige mínimo de <strong>€ 450 brutos/mês</strong> (presença ≥ 70%).</li>
+            <li><strong>Tirocinio Extracurriculare:</strong> mínimo de <strong>€ 450 brutos/mês</strong> nas duas regiões, com presença de 70%. No Vêneto pode cair a € 350 se houver refeição ou vale. <a href="https://www.unive.it/pag/7131/" target="_blank" rel="noopener">Regra do Vêneto</a></li>
+            <li><strong>Idioma:</strong> filtre por vagas em inglês enquanto o italiano estiver no básico.</li>
           </ul>
           <p class="card-foot">Para estágios extracurriculares em tempo integral com visto de estudo, verifique a compatibilidade de carga horária.</p>
         </article>
@@ -318,28 +468,28 @@
       <div class="section-header">
         <span class="section-numeral">TABULA V · CALCULUS</span>
         <h2>Simulador de Caixa Anual (Sem MAECI/IYT)</h2>
-        <p>Combine fontes de renda realistas em Bolonha para estimar o caixa anual bruto esperado no mestrado.</p>
+        <p>Combine fontes de renda da universidade escolhida para estimar o caixa anual bruto esperado no mestrado.</p>
       </div>
 
       <div class="simulator-box">
         <div class="sim-controls">
           <div class="sim-group">
-            <label for="sim-tutorato">Assegno di Tutorato (Unibo)</label>
-            <select id="sim-tutorato">
-              <option value="0">Nenhum (€ 0)</option>
-              <option value="1245">100 horas (€ 1.245)</option>
-              <option value="1867.5" selected>150 horas (€ 1.867,50)</option>
-              <option value="2490">200 horas (€ 2.490)</option>
-              <option value="4980">400 horas (€ 4.980)</option>
+            <label for="sim-uni">Universidade</label>
+            <select id="sim-uni">
+              <option value="unibo">Bolonha (Unibo)</option>
+              <option value="unive">Veneza (Ca' Foscari)</option>
+              <option value="unipd">Pádova (Unipd)</option>
             </select>
           </div>
 
           <div class="sim-group">
-            <label for="sim-150ore">Colaboração 150 ore</label>
-            <select id="sim-150ore">
-              <option value="0" selected>Não elegível / não selecionado (€ 0)</option>
-              <option value="1275">150 horas completas (€ 1.275)</option>
-            </select>
+            <label for="sim-tutorato">Tutoria</label>
+            <select id="sim-tutorato"></select>
+          </div>
+
+          <div class="sim-group">
+            <label for="sim-150ore">Colaboração no campus</label>
+            <select id="sim-150ore"></select>
           </div>
 
           <div class="sim-group">
@@ -375,9 +525,9 @@
         <strong>BONONIA AERARIUM</strong> · Compêndio para o Mestrado em Economia (2027–2029)
       </div>
       <div class="footer-links">
-        <a href="https://bandi.unibo.it" target="_blank" rel="noopener">Bandi Unibo</a>
-        <a href="https://dse.unibo.it" target="_blank" rel="noopener">DSE Unibo</a>
-        <a href="https://www.studenti.unibo.it" target="_blank" rel="noopener">Studenti Online</a>
+        <a href="https://bandi.unibo.it" target="_blank" rel="noopener">Editais de Bolonha</a>
+        <a href="https://www.unive.it/collaborazioni-mirate" target="_blank" rel="noopener">Editais de Veneza</a>
+        <a href="https://www.unipd.it/bandi-tutor" target="_blank" rel="noopener">Editais de Pádova</a>
       </div>
       <div class="footer-note">
         Requisitos conferidos em 25/12/2026. Datas futuras são projeções e nenhuma edição de 2028 em diante está garantida. Leia o regulamento do ano antes de se inscrever.
@@ -385,7 +535,7 @@
     </div>
   </footer>
 
-  <script src="data.js?v=20261225b"></script>
-  <script src="app.js?v=20261225b"></script>
+  <script src="data.js?v=20261225c"></script>
+  <script src="app.js?v=20261225c"></script>
 </body>
 </html>

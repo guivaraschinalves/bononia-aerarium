@@ -10,7 +10,7 @@
   --gold: #a67c37;
   --gold-light: #d4b475;
   --bronze: #6b4e23;
-  --unibo-blue: #1e4b6e;
+  --campus-blue: #1e4b6e;
   --tese-olive: #3e5e3c;
   --radius: 4px;
   --shadow: 0 8px 24px rgba(31, 27, 22, 0.08);
@@ -380,8 +380,8 @@ a:hover {
   transform: scaleY(1.15);
 }
 
-.bar-unibo {
-  background: var(--unibo-blue);
+.bar-campus {
+  background: var(--campus-blue);
 }
 
 .bar-concurso {
@@ -409,7 +409,7 @@ a:hover {
   margin-right: 6px;
 }
 
-.dot-unibo { background: var(--unibo-blue); }
+.dot-campus { background: var(--campus-blue); }
 .dot-concurso { background: var(--crimson); }
 .dot-tese { background: var(--tese-olive); }
 
@@ -536,6 +536,30 @@ a:hover {
   border-radius: 3px;
   padding: 1px 7px;
 }
+
+.uni-tag {
+  display: inline-block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 1px 8px;
+  border-radius: 3px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.gantt-task-name .uni-tag { margin-left: 7px; }
+.uni-unibo { background: var(--crimson); }
+.uni-unive { background: var(--bronze); }
+.uni-unipd { background: var(--campus-blue); }
+
+.uni-picker { margin-bottom: 20px; }
+.uni-table td,
+.uni-table th { min-width: 150px; }
+.uni-table .uni-col-active { background: rgba(166, 124, 55, 0.16); }
+
+[hidden] { display: none !important; }
 
 .comp-who {
   font-size: 0.88rem;
