@@ -120,18 +120,79 @@
   <section id="concursos" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-numeral">TABULA II · CERTAMINA</span>
-        <h2>Competições e Prêmios de Tese</h2>
-        <p>Separação clara entre competições que pagam dinheiro de verdade e desafios que rendem apenas prestígio ou equipamentos.</p>
+        <span class="section-numeral">TABULA II · CERTAMINA &amp; ARS</span>
+        <h2>Oportunidades por Competência</h2>
+        <p>Todas as competições, prêmios acadêmicos e chamadas organizadas pelas habilidades exigidas, separando o que gera caixa direto do que rende currículo ou hardware.</p>
+      </div>
+
+      <div class="matrix-card">
+        <div class="gantt-scroll">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Competência</th>
+                <th>Habilidades centrais</th>
+                <th>Destaques</th>
+                <th>Caixa direto?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Quant &amp; Trading</strong></td>
+                <td>Python, estatística, séries temporais</td>
+                <td>WorldQuant IQC, IMC Prosperity, Citadel, Optiver, RETC, Kaggle, Numerai, Reply</td>
+                <td><span class="status-pill status-yes">Sim (exceto Reply)</span></td>
+              </tr>
+              <tr>
+                <td><strong>2. Valuation &amp; Portfólio</strong></td>
+                <td>Modelagem financeira, <em>equity research</em></td>
+                <td>GCCH (Harvard), SDA Bocconi, Stock Pitch Europa, Accuracy, CFA, Bloomberg</td>
+                <td><span class="status-pill status-mix">GCCH / Bocconi (€ 5k+)</span></td>
+              </tr>
+              <tr>
+                <td><strong>3. Consultoria &amp; Cases</strong></td>
+                <td>Estratégia corporativa, <em>pitch</em>, finanças</td>
+                <td>WU Business Case, BCG Strategy Cup, BNP Ace Manager, Bain, P&amp;G CEO</td>
+                <td><span class="status-pill status-mix">WU / BCG / BNP</span></td>
+              </tr>
+              <tr>
+                <td><strong>4. Economia Política &amp; Macro</strong></td>
+                <td>Escrita analítica, política monetária, mercado</td>
+                <td>St. Gallen, Hayek (MPS), Fraser (Graduate), Law &amp; Economics, IEA</td>
+                <td><span class="status-pill status-yes">Sim</span></td>
+              </tr>
+              <tr>
+                <td><strong>5. Acadêmico &amp; Pós-Mestrado</strong></td>
+                <td>Dissertação empírica, pesquisa, monitoria</td>
+                <td>ASSIOM FOREX, Mario Arcelli, DSE Unibo, Banca d'Italia, UniCredit, ABI/ANIA/fRDB</td>
+                <td><span class="status-pill status-yes">Sim</span></td>
+              </tr>
+              <tr>
+                <td><strong>6. Inovação &amp; Startups</strong></td>
+                <td>Prototipação, modelo de negócio</td>
+                <td>Startup Day Unibo (Almacube), Hackathons (ex.: Invitalia)</td>
+                <td><span class="status-pill status-yes">Sim / Incubação</span></td>
+              </tr>
+              <tr>
+                <td><strong>7. Trabalho &amp; Didática</strong></td>
+                <td>Rotina corporativa, tutoria, ensino</td>
+                <td>Assegni di tutorato, 150 ore, Tirocini, Part-time, Ripetizioni (<a href="#unibo">ver Tabula III</a>)</td>
+                <td><span class="status-pill status-yes">Renda mensal</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div class="controls-bar">
-        <div class="pill-group" role="group" aria-label="Filtrar competições">
+        <div class="pill-group" role="group" aria-label="Filtrar competições por competência">
           <button class="pill active" data-comp-filter="all">Todas</button>
           <button class="pill" data-comp-filter="quant">Quant &amp; Trading</button>
-          <button class="pill" data-comp-filter="case">Cases &amp; Consultoria</button>
-          <button class="pill" data-comp-filter="ensaio">Ensaios &amp; Mercado</button>
-          <button class="pill" data-comp-filter="tese">Prêmios de Tese</button>
+          <button class="pill" data-comp-filter="valuation">Valuation &amp; Portfólio</button>
+          <button class="pill" data-comp-filter="consultoria">Consultoria &amp; Cases</button>
+          <button class="pill" data-comp-filter="economia">Economia Política</button>
+          <button class="pill" data-comp-filter="academico">Acadêmico &amp; Pós</button>
+          <button class="pill" data-comp-filter="inovacao">Inovação &amp; Startups</button>
           <button class="pill" data-comp-filter="prestigio">Sem Dinheiro (Alerta)</button>
         </div>
       </div>
