@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bononia Aerarium — Concursos, Renda e Calendário na Itália (2027–2029)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="marble-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation Ribbon -->
+  <header class="imperial-nav">
+    <div class="container nav-inner">
+      <a href="#topo" class="brand">
+        <svg class="laurel-icon" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <path d="M32 54 C20 50, 12 38, 12 24 C12 16, 16 10, 20 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M32 54 C44 50, 52 38, 52 24 C52 16, 48 10, 44 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <ellipse cx="14" cy="28" rx="4.5" ry="2.2" transform="rotate(-35 14 28)" fill="currentColor"/>
+          <ellipse cx="15" cy="19" rx="4.5" ry="2.2" transform="rotate(-25 15 19)" fill="currentColor"/>
+          <ellipse cx="19" cy="12" rx="4" ry="2" transform="rotate(-15 19 12)" fill="currentColor"/>
+          <ellipse cx="17" cy="37" rx="4.5" ry="2.2" transform="rotate(-45 17 37)" fill="currentColor"/>
+          <ellipse cx="23" cy="45" rx="4.5" ry="2.2" transform="rotate(-55 23 45)" fill="currentColor"/>
+          <ellipse cx="50" cy="28" rx="4.5" ry="2.2" transform="rotate(35 50 28)" fill="currentColor"/>
+          <ellipse cx="49" cy="19" rx="4.5" ry="2.2" transform="rotate(25 49 19)" fill="currentColor"/>
+          <ellipse cx="45" cy="12" rx="4" ry="2" transform="rotate(15 45 12)" fill="currentColor"/>
+          <ellipse cx="47" cy="37" rx="4.5" ry="2.2" transform="rotate(45 47 37)" fill="currentColor"/>
+          <ellipse cx="41" cy="45" rx="4.5" ry="2.2" transform="rotate(55 41 45)" fill="currentColor"/>
+          <text x="32" y="34" text-anchor="middle" font-family="Cinzel, serif" font-size="11" font-weight="700" fill="currentColor">SPQR</text>
+        </svg>
+        <span>BONONIA AERARIUM</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#calendario">Calendário</a>
+        <a href="#concursos">Concursos</a>
+        <a href="#unibo">Unibo &amp; Trabalho</a>
+        <a href="#lex">Lex Romana</a>
+        <a href="#simulador">Simulador</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="topo" class="hero">
+    <div class="container hero-inner">
+      <div class="roman-inscription">BONONIA · AD MMXXVII – MMXXIX · ECONOMIA &amp; FINANÇAS</div>
+      <h1>O Manual do Erário em Bolonha</h1>
+      <p class="hero-subtitle">
+        Estratégias de financiamento próprio durante o mestrado na Itália, sem depender de bolsas como <strong>MAECI</strong> ou <strong>IYT</strong>: competições que pagam em dinheiro, editais da Unibo, estágios na Emília-Romanha e limites legais.
+      </p>
+
+      <div class="meander-border" aria-hidden="true"></div>
+
+      <div class="kpi-grid">
+        <article class="kpi-plaque">
+          <div class="kpi-roman">I · CERTAMINA</div>
+          <div class="kpi-value">US$ 100k+</div>
+          <div class="kpi-label">Pools globais em Quant &amp; Trading (WorldQuant, IMC)</div>
+        </article>
+        <article class="kpi-plaque">
+          <div class="kpi-roman">II · TUTORATO</div>
+          <div class="kpi-value">€ 1.245 – € 4.980</div>
+          <div class="kpi-label">Assegni Unibo isentos de IRPEF (100h a 400h)</div>
+        </article>
+        <article class="kpi-plaque">
+          <div class="kpi-roman">III · THESIS</div>
+          <div class="kpi-value">€ 1.500 – € 3.500</div>
+          <div class="kpi-label">Premi di Laurea para teses em Finanças e Economia</div>
+        </article>
+        <article class="kpi-plaque">
+          <div class="kpi-roman">IV · LEX STUDII</div>
+          <div class="kpi-value">20h / sem</div>
+          <div class="kpi-label">Teto legal no visto de estudo (1.040h/ano)</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Timeline / Gantt Section -->
+  <section id="calendario" class="section section-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TABULA I · FASTI</span>
+        <h2>Calendário Projetado (Out/2027 – Out/2029)</h2>
+        <p>Projeção baseada nas janelas históricas anuais de cada edital e competição. As janelas anuais do Ano 1 repetem-se no Ano 2.</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="pill-group" role="group" aria-label="Selecionar ciclo do calendário">
+          <button class="pill active" data-cycle="ano1">Ano 1 (Out/27 – Set/28)</button>
+          <button class="pill" data-cycle="ano2">Ano 2 &amp; Tese (Out/28 – Out/29)</button>
+        </div>
+        <div class="pill-group" role="group" aria-label="Filtrar categoria do calendário">
+          <button class="pill-sub active" data-cal-filter="all">Tudo</button>
+          <button class="pill-sub" data-cal-filter="unibo">Unibo</button>
+          <button class="pill-sub" data-cal-filter="concurso">Concursos</button>
+          <button class="pill-sub" data-cal-filter="tese">Prêmios de Tese</button>
+        </div>
+      </div>
+
+      <div class="gantt-card">
+        <div id="gantt-container" class="gantt-scroll"></div>
+        <div class="gantt-legend">
+          <span><i class="dot dot-unibo"></i> Editais Unibo</span>
+          <span><i class="dot dot-concurso"></i> Concursos Internacionais</span>
+          <span><i class="dot dot-tese"></i> Premi di Laurea (2029)</span>
+        </div>
+      </div>
+
+      <div class="callout-stone">
+        <strong>Atenção pré-embarque (Jul–Set/2027):</strong> a primeira leva anual dos <em>assegni di tutorato</em> da Unibo costuma fechar entre julho e setembro. Assim que tiver matrícula formalizada, acompanhe <a href="https://bandi.unibo.it" target="_blank" rel="noopener">bandi.unibo.it</a> e o <a href="https://www.studenti.unibo.it" target="_blank" rel="noopener">Studenti Online</a>.
+      </div>
+    </div>
+  </section>
+
+  <!-- Competitions Compendium -->
+  <section id="concursos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TABULA II · CERTAMINA</span>
+        <h2>Competições e Prêmios de Tese</h2>
+        <p>Separação clara entre competições que pagam dinheiro de verdade e desafios que rendem apenas prestígio ou equipamentos.</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="pill-group" role="group" aria-label="Filtrar competições">
+          <button class="pill active" data-comp-filter="all">Todas</button>
+          <button class="pill" data-comp-filter="quant">Quant &amp; Trading</button>
+          <button class="pill" data-comp-filter="case">Cases &amp; Consultoria</button>
+          <button class="pill" data-comp-filter="ensaio">Ensaios &amp; Mercado</button>
+          <button class="pill" data-comp-filter="tese">Prêmios de Tese</button>
+          <button class="pill" data-comp-filter="prestigio">Sem Dinheiro (Alerta)</button>
+        </div>
+      </div>
+
+      <div id="competitions-grid" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- Unibo & Work Options -->
+  <section id="unibo" class="section section-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TABULA III · STIPENDIA</span>
+        <h2>Trabalho na Unibo e no Mercado Italiano</h2>
+        <p>Fontes de renda previsível durante o mestrado para cobrir moradia e custos em Bolonha.</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="roman-card">
+          <div class="card-tag">PRIORIDADE · ISENTO DE IRPEF</div>
+          <h3>Assegni di Tutorato (Unibo)</h3>
+          <p>Bolsas de tutoria didática ou de apoio para mestrandos auxiliarem alunos da graduação e serviços do campus via Studenti Online.</p>
+          <ul class="roman-list">
+            <li><strong>100 horas:</strong> € 1.245,00 (bruto ao beneficiário)</li>
+            <li><strong>150 horas:</strong> € 1.867,50</li>
+            <li><strong>200 horas:</strong> € 2.490,00</li>
+            <li><strong>400 horas:</strong> € 4.980,00</li>
+          </ul>
+          <p class="card-foot">Isentos de IRPEF; há apenas desconto de 1/3 da alíquota INPS (Gestione Separata).</p>
+        </article>
+
+        <article class="roman-card">
+          <div class="card-tag">ATENÇÃO AO CORTE ISEE</div>
+          <h3>Colaboração "150 Ore" (Unibo)</h3>
+          <p>Trabalho parcial em bibliotecas, laboratórios e atendimento ao estudante dentro da universidade.</p>
+          <ul class="roman-list">
+            <li><strong>Valor por hora:</strong> € 8,50/hora</li>
+            <li><strong>Teto anual:</strong> até € 1.275,00 (isentos de imposto)</li>
+            <li><strong>Prazo típico:</strong> edital de outono, fecha no fim de novembro</li>
+          </ul>
+          <p class="card-foot">A seleção pontua créditos (CFU), idade e ISEE (renda/patrimônio familiar), o que pode reduzir sua pontuação se não tiver ISEE baixo.</p>
+        </article>
+
+        <article class="roman-card">
+          <div class="card-tag">EMÍLIA-ROMANHA</div>
+          <h3>Tirocini (Estágios Remunerados)</h3>
+          <p>Porta de entrada para consultorias, bancos e empresas de dados em Bolonha e Milão.</p>
+          <ul class="roman-list">
+            <li><strong>Tirocinio Curriculare:</strong> vale créditos do mestrado e não exige conversão de visto; bolsa é opcional pela empresa.</li>
+            <li><strong>Tirocinio Extracurriculare:</strong> lei da Emília-Romanha exige mínimo de <strong>€ 450 brutos/mês</strong> (presença ≥ 70%).</li>
+          </ul>
+          <p class="card-foot">Para estágios extracurriculares em tempo integral com visto de estudo, verifique a compatibilidade de carga horária.</p>
+        </article>
+
+        <article class="roman-card">
+          <div class="card-tag">AUTÔNOMO PONTUAL &amp; PART-TIME</div>
+          <h3>Part-time &amp; Aulas Particulares</h3>
+          <p>Empregos formais de meio período ou <em>ripetizioni</em> (inglês, português, econometria e economia).</p>
+          <ul class="roman-list">
+            <li><strong>Aulas ocasionais:</strong> emitidas por <em>ricevuta di prestazione occasionale</em>.</li>
+            <li><strong>Selo fiscal:</strong> recibos acima de € 77,47 exigem <em>marca da bollo</em> de € 2,00.</li>
+            <li><strong>Consultoria contínua:</strong> atividades habituais exigem <em>Partita IVA</em>.</li>
+          </ul>
+          <p class="card-foot">O regime simplificado de 15% para aulas particulares vale só para professores de escola concursados, não para estudantes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal & Tax Rules (Lex Romana) -->
+  <section id="lex" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TABULA IV · LEX ROMANA</span>
+        <h2>Regras do Visto de Estudo e Fisco Italiano</h2>
+        <p>Limites aplicáveis para quem reside na Itália com <em>permesso di soggiorno per studio</em> (cidadãos extra-UE).</p>
+      </div>
+
+      <div class="lex-grid">
+        <div class="lex-item">
+          <h3>1. Teto constante de 20h por semana</h3>
+          <p>O visto de estudo permite trabalhar no máximo <strong>20 horas semanais</strong> e <strong>1.040 horas anuais</strong> (vale para emprego CLT e trabalho ocasional). Não é permitido trabalhar 40h nas férias para compensar o ano.</p>
+        </div>
+        <div class="lex-item">
+          <h3>2. Prêmios ocasionais vs. Partita IVA</h3>
+          <p>Ganhar um prêmio pontual em concurso não obriga abrir empresa nem altera o visto. Se a atividade virar prestação contínua (como consultoria recorrente ou aulas semanais fixas), exige <em>Partita IVA</em> e conversão do visto para trabalho autônomo (possível o ano todo fora das cotas, mediante requisitos de renda).</p>
+        </div>
+        <div class="lex-item">
+          <h3>3. O mito dos € 5.000 sem imposto</h3>
+          <p>Ganhar abaixo de <strong>€ 5.000/ano</strong> em prestação ocasional isenta você da contribuição previdenciária do INPS, mas <strong>não torna o valor livre de imposto de renda</strong>. Todo rendimento italiano entra na declaração anual (730 ou Redditi PF).</p>
+        </div>
+        <div class="lex-item">
+          <h3>4. Renovação do Permesso</h3>
+          <p>A Questura renova o visto pelo seu desempenho acadêmico (aprovação nas matérias). Trabalhar é permitido para se manter, mas reprovar por excesso de horas trabalhadas coloca a renovação em risco.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Cash Simulator -->
+  <section id="simulador" class="section section-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-numeral">TABULA V · CALCULUS</span>
+        <h2>Simulador de Caixa Anual (Sem MAECI/IYT)</h2>
+        <p>Combine fontes de renda realistas em Bolonha para estimar o caixa anual bruto esperado no mestrado.</p>
+      </div>
+
+      <div class="simulator-box">
+        <div class="sim-controls">
+          <div class="sim-group">
+            <label for="sim-tutorato">Assegno di Tutorato (Unibo)</label>
+            <select id="sim-tutorato">
+              <option value="0">Nenhum (€ 0)</option>
+              <option value="1245">100 horas (€ 1.245)</option>
+              <option value="1867.5" selected>150 horas (€ 1.867,50)</option>
+              <option value="2490">200 horas (€ 2.490)</option>
+              <option value="4980">400 horas (€ 4.980)</option>
+            </select>
+          </div>
+
+          <div class="sim-group">
+            <label for="sim-150ore">Colaboração 150 ore</label>
+            <select id="sim-150ore">
+              <option value="0" selected>Não elegível / não selecionado (€ 0)</option>
+              <option value="1275">150 horas completas (€ 1.275)</option>
+            </select>
+          </div>
+
+          <div class="sim-group">
+            <label for="sim-tirocinio">Meses de Tirocinio / Part-time (<span id="tirocinio-meses-label">6</span> meses)</label>
+            <input type="range" id="sim-tirocinio" min="0" max="12" value="6" />
+            <div class="sim-sub-row">
+              <label for="sim-tirocinio-valor">Bolsa/salário mensal (€):</label>
+              <input type="number" id="sim-tirocinio-valor" min="0" max="2500" step="50" value="600" />
+            </div>
+          </div>
+
+          <div class="sim-group">
+            <label for="sim-extra">Aulas particulares / Prêmios ocasionais (€/ano)</label>
+            <input type="number" id="sim-extra" min="0" max="15000" step="100" value="1000" />
+          </div>
+        </div>
+
+        <div class="sim-result">
+          <div class="sim-result-label">CAIXA ANUAL ESTIMADO</div>
+          <div id="sim-total" class="sim-result-value">€ 6.467,50</div>
+          <div id="sim-monthly" class="sim-result-monthly">Média de € 538,96 / mês ao longo de 12 meses</div>
+          <div class="sim-breakdown" id="sim-breakdown"></div>
+          <p class="sim-note">Estimativa ilustrativa com base nos pisos e valores padrão observados. Valores de estágio e trabalho dependem da carga horária (teto de 20h/semana no visto de estudo) e tributação aplicável.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="imperial-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>BONONIA AERARIUM</strong> · Compêndio para o Mestrado em Economia (2027–2029)
+      </div>
+      <div class="footer-links">
+        <a href="https://bandi.unibo.it" target="_blank" rel="noopener">Bandi Unibo</a>
+        <a href="https://dse.unibo.it" target="_blank" rel="noopener">DSE Unibo</a>
+        <a href="https://www.studenti.unibo.it" target="_blank" rel="noopener">Studenti Online</a>
+      </div>
+      <div class="footer-note">
+        Nota: competições de data variável (Hayek Essay Contest, IEA, BNP Paribas Ace Manager e prêmios departamentais DSE) devem ser verificadas na abertura anual de cada edital.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
